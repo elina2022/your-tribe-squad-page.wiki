@@ -1,0 +1,1 @@
+Van wat we tot nu toe begrijpen, is integreren je project online zetten? Zo ja, dan hebben we dit gedaan door updates van onze squad-page te pushen in GitHub.
